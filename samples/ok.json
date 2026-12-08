@@ -1,0 +1,34 @@
+{
+  "exchanges": [
+    {
+      "id": "a1-impersonation",
+      "request": "grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Atoken-exchange&audience=urn%3Aexample%3Acooperation-context&subject_token=eyJhbGciOiAibm9uZSJ9.eyJhdWQiOiAiaHR0cHM6Ly9hcy5leGFtcGxlLmNvbSIsICJpc3MiOiAiaHR0cHM6Ly9vcmlnaW5hbC1pc3N1ZXIuZXhhbXBsZS5uZXQiLCAiZXhwIjogMTQ0MTkxMDYwMCwgIm5iZiI6IDE0NDE5MDkwMDAsICJzdWIiOiAiYmRjQGV4YW1wbGUubmV0IiwgInNjb3BlIjogIm9yZGVycyBwcm9maWxlIGhpc3RvcnkifQ.&subject_token_type=urn%3Aietf%3Aparams%3Aoauth%3Atoken-type%3Ajwt",
+      "response": {
+        "access_token": "eyJhbGciOiAibm9uZSJ9.eyJhdWQiOiAidXJuOmV4YW1wbGU6Y29vcGVyYXRpb24tY29udGV4dCIsICJpc3MiOiAiaHR0cHM6Ly9hcy5leGFtcGxlLmNvbSIsICJleHAiOiAxNDQxOTEzNjEwLCAic3ViIjogImJkY0BleGFtcGxlLm5ldCIsICJzY29wZSI6ICJvcmRlcnMgcHJvZmlsZSBoaXN0b3J5In0.",
+        "issued_token_type": "urn:ietf:params:oauth:token-type:access_token",
+        "token_type": "Bearer",
+        "expires_in": 3600
+      }
+    },
+    {
+      "id": "a2-delegation",
+      "request": "grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Atoken-exchange&audience=urn%3Aexample%3Acooperation-context&subject_token=eyJhbGciOiAibm9uZSJ9.eyJhdWQiOiAiaHR0cHM6Ly9hcy5leGFtcGxlLmNvbSIsICJpc3MiOiAiaHR0cHM6Ly9vcmlnaW5hbC1pc3N1ZXIuZXhhbXBsZS5uZXQiLCAiZXhwIjogMTQ0MTkxMDA2MCwgInNjb3BlIjogInN0YXR1cyBmZWVkIiwgInN1YiI6ICJ1c2VyQGV4YW1wbGUubmV0IiwgIm1heV9hY3QiOiB7InN1YiI6ICJhZG1pbkBleGFtcGxlLm5ldCJ9fQ.&subject_token_type=urn%3Aietf%3Aparams%3Aoauth%3Atoken-type%3Ajwt&actor_token=eyJhbGciOiAibm9uZSJ9.eyJhdWQiOiAiaHR0cHM6Ly9hcy5leGFtcGxlLmNvbSIsICJpc3MiOiAiaHR0cHM6Ly9vcmlnaW5hbC1pc3N1ZXIuZXhhbXBsZS5uZXQiLCAiZXhwIjogMTQ0MTkxMDA2MCwgInN1YiI6ICJhZG1pbkBleGFtcGxlLm5ldCJ9.&actor_token_type=urn%3Aietf%3Aparams%3Aoauth%3Atoken-type%3Ajwt",
+      "response": {
+        "access_token": "eyJhbGciOiAibm9uZSJ9.eyJhdWQiOiAidXJuOmV4YW1wbGU6Y29vcGVyYXRpb24tY29udGV4dCIsICJpc3MiOiAiaHR0cHM6Ly9hcy5leGFtcGxlLmNvbSIsICJleHAiOiAxNDQxOTEzNjEwLCAic2NvcGUiOiAic3RhdHVzIGZlZWQiLCAic3ViIjogInVzZXJAZXhhbXBsZS5uZXQiLCAiYWN0IjogeyJzdWIiOiAiYWRtaW5AZXhhbXBsZS5uZXQifX0.",
+        "issued_token_type": "urn:ietf:params:oauth:token-type:jwt",
+        "token_type": "N_A",
+        "expires_in": 3600
+      }
+    },
+    {
+      "id": "fig3-time",
+      "request": "grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Atoken-exchange&resource=https%3A%2F%2Fbackend.example.com%2Fapi&subject_token=made-up-opaque-subject-0001&subject_token_type=urn%3Aietf%3Aparams%3Aoauth%3Atoken-type%3Aaccess_token",
+      "response": {
+        "access_token": "eyJhbGciOiAibm9uZSJ9.eyJhdWQiOiAiaHR0cHM6Ly9iYWNrZW5kLmV4YW1wbGUuY29tIiwgImlzcyI6ICJodHRwczovL2FzLmV4YW1wbGUuY29tIiwgImlhdCI6IDE0NDE5MTc1MzMsICJleHAiOiAxNDQxOTE3NTkzLCAic3ViIjogInNlcnZpY2VAZXhhbXBsZS5uZXQifQ.",
+        "issued_token_type": "urn:ietf:params:oauth:token-type:access_token",
+        "token_type": "Bearer",
+        "expires_in": 60
+      }
+    }
+  ]
+}

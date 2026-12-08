@@ -1,0 +1,13 @@
+samples/ok.json:a1-impersonation times info: derived issue time T = exp - expires_in = 1441910010
+samples/ok.json:a1-impersonation times info: the subject token has 590 seconds left at T
+samples/ok.json:a1-impersonation times info: issued exp 1441913610 is later than the subject token exp 1441910600 (the input expiry may influence the output; it is not a bound)
+samples/ok.json:a2-delegation actor-claims info: issued token act depth 1; only the outermost act is the current actor
+samples/ok.json:a2-delegation times info: derived issue time T = exp - expires_in = 1441910010
+samples/ok.json:a2-delegation times info: the subject token has 50 seconds left at T
+samples/ok.json:a2-delegation times info: the actor token has 50 seconds left at T
+samples/ok.json:a2-delegation times info: issued exp 1441913610 is later than the subject token exp 1441910060 (the input expiry may influence the output; it is not a bound)
+samples/ok.json:fig3-time request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/ok.json:fig3-time times info: issued exp - iat equals expires_in 60
+samples/ok.json:fig3-time times info: derived issue time T = exp - expires_in = 1441917533
+summary: files=1 exchanges=3 error=0 warning=0 info=11
+not verified offline: signatures, keys, token validity, authorization policy
