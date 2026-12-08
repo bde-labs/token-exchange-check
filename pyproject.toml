@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-exchange-check"
+version = "0.1.0"
+description = "Check saved OAuth 2.0 Token Exchange (RFC 8693) requests and responses against the RFC's own rules, fully offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["oauth2", "rfc8693", "token-exchange", "jwt", "ai-agents", "delegation", "security", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+token-exchange-check = "token_exchange_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/token-exchange-check"
+Repository = "https://github.com/bde-labs/token-exchange-check"
+Issues = "https://github.com/bde-labs/token-exchange-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["token_exchange_check*"]

@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Runs the tests and the CLI on the committed samples. Offline, standard library only, writes no files.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+
+python3 -B -m unittest discover -s tests -t . -q
+
+run() {
+  local want_code="$1" sample="$2" got code
+  set +e
+  got="$(python3 -B -m token_exchange_check "samples/$sample.json")"
+  code=$?
+  set -e
+  if [ "$code" -ne "$want_code" ]; then
+    echo "check: samples/$sample.json exited $code, want $want_code" >&2
+    exit 1
+  fi
+  if [ "$got" != "$(cat "samples/$sample.expected")" ]; then
+    echo "check: samples/$sample.json output differs from samples/$sample.expected" >&2
+    exit 1
+  fi
+}
+run 0 ok
+run 1 bad
+
+set +e
+python3 -B -m token_exchange_check samples/broken.json >/dev/null 2>&1
+code=$?
+set -e
+if [ "$code" -ne 2 ]; then
+  echo "check: samples/broken.json exited $code, want 2" >&2
+  exit 1
+fi
+echo "check: OK"

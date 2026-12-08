@@ -1,0 +1,58 @@
+samples/bad.json:grant-wrong request error: grant_type "urn:ietf:params:oauth:grant-type:jwt-bearer" is not "urn:ietf:params:oauth:grant-type:token-exchange"
+samples/bad.json:grant-wrong request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:grant-wrong response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:grant-missing request error: grant_type is missing
+samples/bad.json:grant-missing request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:grant-missing response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:grant-twice request error: parameter "grant_type" appears 2 times; only resource and audience may repeat
+samples/bad.json:grant-twice request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:grant-twice response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:subject-token-missing request error: subject_token is missing
+samples/bad.json:subject-token-missing response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:subject-type-missing request error: subject_token_type is missing
+samples/bad.json:subject-type-missing request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:subject-type-missing response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:subject-type-not-uri request error: subject_token_type "custom" is not a URI
+samples/bad.json:subject-type-not-uri request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:subject-type-not-uri response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:actor-type-missing request error: actor_token_type is missing although actor_token is present
+samples/bad.json:actor-type-missing request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:actor-type-missing request info: actor_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:actor-type-missing response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:actor-type-alone request error: actor_token_type is present without actor_token
+samples/bad.json:actor-type-alone request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:actor-type-alone response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:resource-fragment request error: resource "https://b.example/api#x" has a fragment
+samples/bad.json:resource-fragment request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:resource-fragment response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:resource-relative request error: resource "/api" is not an absolute URI
+samples/bad.json:resource-relative request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:resource-relative response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:scope-quote request error: scope "a \"b" does not match the RFC 6749 scope syntax
+samples/bad.json:scope-quote request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:scope-quote response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:form-invalid request error: request body is not a valid form: character U+0020 at offset 12 is outside the form allowlist
+samples/bad.json:form-invalid response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:ok-status-holds-error request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:ok-status-holds-error response error: access_token is missing or not a non-empty string
+samples/bad.json:ok-status-holds-error response error: issued_token_type is missing or not a non-empty string
+samples/bad.json:ok-status-holds-error response error: token_type is missing or not a non-empty string
+samples/bad.json:ok-status-holds-error response info: expires_in is absent (RECOMMENDED)
+samples/bad.json:status-500 request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:status-500 response error: status 500 is not a 400 or 401 error response with a string "error"
+samples/bad.json:expires-zero request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:expires-zero response error: expires_in 0 is not a positive integer
+samples/bad.json:expires-zero response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:issued-type-not-uri request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:issued-type-not-uri response error: issued_token_type "jwt" is not a URI
+samples/bad.json:issued-type-not-uri response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:response-scope-bad request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:response-scope-bad response info: access_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:response-scope-bad response error: response scope "" does not match the RFC 6749 scope syntax
+samples/bad.json:scope-missing-differs request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:scope-missing-differs response error: response has no scope, but the issued token scope "orders profile history" differs from the requested scope "orders"
+samples/bad.json:act-not-object request info: subject_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:act-not-object request info: actor_token is opaque (not a readable JWT); its claims are not checked
+samples/bad.json:act-not-object actor-claims error: issued token act is not an object
+summary: files=1 exchanges=19 error=21 warning=0 info=35
+not verified offline: signatures, keys, token validity, authorization policy
